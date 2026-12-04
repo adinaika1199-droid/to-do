@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div class="app">
+
+    <div class="top">
+        <div>
+            <h1>Салам! 👋</h1>
+            <p>Бүгүнкү планыӊ</p>
+        </div>
+
+        <button class="add" onclick="addTask()">+</button>
+    </div>
+
+    <div class="calendar">
+        <h2>3-октябрь</h2>
+        <p>Убактыңды туура колдон!</p>
+    </div>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h2 id="all">3</h2>
+            <p>Бардыгы</p>
+        </div>
+
+        <div class="stat">
+            <h2 id="done">0</h2>
+            <p>Бүттү</p>
+        </div>
+
+        <div class="stat">
+            <h2 id="left">3</h2>
+            <p>Калды</p>
+        </div>
+
+    </div>
+
+    <h2>📚 Тапшырмалар</h2>
+
+    <div id="tasks">
+
+        <div class="task">
+            <input type="checkbox" onchange="updateTasks()">
+            <span>Подкотовка к уроку</span>
+        </div>
+
+        <div class="task">
+            <input type="checkbox" onchange="updateTasks()">
+            <span>русский язык</span>
+        </div>
+
+        <div class="task">
+            <input type="checkbox" onchange="updateTasks()">
+            <span>Англис тили</span>
+        </div>
+         <div class="task">
+            <input type="checkbox" onchange="updateTasks()">
+            <span>цитать </span>
+        </div>
+         <div class="task">
+            <input type="checkbox" onchange="updateTasks()">
+            <span>спорт</span>
+        </div>
+     <script src="app.js"></script>
+    
+
+
